@@ -75,3 +75,4 @@ The following CSS will be generated:
 
 # Sources
 http://thesassway.com/intermediate/understanding-placeholder-selectors
+http://blog.teamtreehouse.com/extending-placeholder-selectors-with-sass
