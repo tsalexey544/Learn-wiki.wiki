@@ -1,6 +1,6 @@
 # @extend
 
-The @extend directive allows us to share styles between selectors.
+The @extend directive allows one selector to inherit the styles of another selector. It prevents code bloat by grouping selectors that share the same styles into one rule.
 
 ```
 .icon {
@@ -37,10 +37,7 @@ Which will generate the following output:
 ```
 
 # Placeholder
-
-They are very similar to class selectors, but instead of using a period (.) at the start, the percent character (%) is used. Placeholder selectors have the additional property that they will not show up in the generated CSS, only the selectors that extend them will be included in the output.
-
-Going back to our initial example, if our icon styles are defined like so:
+They’re also referred to as “silent classes” because they won’t appear in our CSS output unless we @extend them.
 
 ```
 %icon {
