@@ -1,4 +1,39 @@
 # @mixin
+A mixin allows you to create reusable chunks of CSS. Being able to do this will help you to avoid writing repetitive code. For example:
+
+```
+@mixin linx ($link, $visit, $hover, $active) {
+  a {
+    color: $link;
+    &:visited {
+      color: $visit;
+    }
+    &:hover {
+      color: $hover;   
+    }
+    &:active {
+      color: $active;
+    }
+  }
+}
+
+@include linx(white, blue, green, red);
+```
+
+or inside:
+
+```
+$font-base: 12px;
+
+@mixin sample {
+  font-size: $font-base;
+}
+
+p {
+  @include sample;
+}
+```
+
 # =
 # Lists
 http://clubmate.fi/lists-in-sass-syntax-and-use-cases-with-examples/
