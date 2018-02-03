@@ -1,3 +1,6 @@
+# Functions 
+* percentage( 1 / 2); // 50%
+
 # @mixin
 A mixin allows you to create reusable chunks of CSS. Being able to do this will help you to avoid writing repetitive code. For example:
 
