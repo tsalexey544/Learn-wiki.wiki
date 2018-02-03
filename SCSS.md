@@ -73,6 +73,36 @@ The following CSS will be generated:
 }
 ```
 
-# Sources
+## Sources
 http://thesassway.com/intermediate/understanding-placeholder-selectors
 http://blog.teamtreehouse.com/extending-placeholder-selectors-with-sass
+
+
+# @if, @for, @each and @while
+
+**@for**
+```
+@for $i from 1 through 8 {
+  $width: percentage(1 / $i);
+    
+  .col-#{$i} {
+    width: $width;
+  }
+}
+```
+
+**@while**
+```
+$num: 4;
+
+@while $num > 0 {
+    .module-#{$num} {
+        content: "#{$num}";
+    }
+
+    $num: $num - 1;
+}
+```
+
+## Sources
+http://clubmate.fi/for-while-and-each-loops-in-sass/
