@@ -104,5 +104,22 @@ $num: 4;
 }
 ```
 
+**@each**
+```
+$list: arnold sylvester dolf jean chuck;
+
+@mixin author-imgs {
+  @each $manly-man in $list {
+    .photo-#{$manly-man} {
+        background: image-url("avatars/#{$manly-man}.png") no-repeat;
+    }
+  }
+}
+
+.author-bio {
+    @include author-imgs();
+}
+```
+
 ## Sources
 http://clubmate.fi/for-while-and-each-loops-in-sass/
