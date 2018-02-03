@@ -1,6 +1,7 @@
 # @mixin
 # =
-
+# Lists
+http://clubmate.fi/lists-in-sass-syntax-and-use-cases-with-examples/
 
 # @extend
 
@@ -130,6 +131,31 @@ http://clubmate.fi/for-while-and-each-loops-in-sass/
 
 
 # Map
+
+Basic map:
+```
+$primary-colors: (
+    "red":   "#ff0000",
+    "green": "#00ff00",
+    "blue":  "#0000ff"
+);
+```
+
+```
+@each $color in $primary-colors {
+    .thing {
+        content: "#{$color}";
+    }
+}
+```
+
+```
+@each $color-name, $color-code in $primary-colors {
+  .color-#{$color-name} {
+    background: $color-code;
+  }
+}
+```
 
 * **map-get ($map, $key)** - Returns the value in a map associated with a given key.
 * **map-merge($map1, $map2)** - Merges two maps together into a new map.
