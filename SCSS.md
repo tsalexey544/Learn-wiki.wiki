@@ -205,3 +205,31 @@ $primary-colors: (
 
 ## Sources
 http://clubmate.fi/sass-maps-syntax-examples-and-good-things/#header
+
+
+# @at-roots
+
+By default @at-root will move nested styles out from within a parent selector but it’s also possible to use it to move outside of nested directives such as @media as well. You can pass an argument of (without: media) to keep the nesting but jump out of the directive or you can use (with: media) to keep the directive but lose the nesting.
+
+```
+@media print {
+  .page {
+    width: 8in;
+    @at-root (without: media) {
+      color: red;
+    }
+  }
+}
+```
+
+```
+@media print {
+  .page {
+    width: 8in;
+  }
+}
+.page {
+  color: red;
+}
+
+```
