@@ -237,6 +237,20 @@ By default @at-root will move nested styles out from within a parent selector bu
 ## Sources
 http://sassbreak.com/getting-back-to-our-roots/
 
+# !default
+```
+$background: tomato;
+$background: green !default;
+
+.block {
+  width: 100%;
+  height: 100vh;
+  background: $background;
+}
+```
+.block is `Tomato`
+https://codepen.io/tsalexey544/pen/vdJZxB
+
 
 # Read later
 http://sassbreak.com/intro-to-react-router/
