@@ -10,6 +10,7 @@ Generally, use the $GLOBALS array to access global variables inside functions in
 * int 
 * string
 
+_Declaring an argument type_
 ```
 function countdown(int $top) { 
   while ($top > 0) {
@@ -17,5 +18,14 @@ function countdown(int $top) {
     $top--; 
   }
     print "boom!\n"; 
+}
+```
+_Declaring a return type_
+```
+function restaurant_check($meal, $tax, $tip): float { 
+  $tax_amount = $meal * ($tax / 100);
+  $tip_amount = $meal * ($tip / 100);
+  $total_amount = $meal + $tax_amount + $tip_amount;
+  return $total_amount; 
 }
 ```
